@@ -9,7 +9,7 @@ function detectLanguage() {
     const saved = localStorage.getItem(languageKey);
     if (languages.includes(saved)) return saved;
   } catch {}
-  return (navigator.languages || [navigator.language]).map(code=>code.split('-')[0]).find(code=>languages.includes(code)) || 'en';
+  return 'ja';
 }
 let language = detectLanguage();
 const messages = {

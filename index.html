@@ -1,18 +1,18 @@
 <!doctype html>
-<html lang="en">
+<html lang="ja">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#0d0e13">
-  <title>Nocturne Atlas</title>
-  <meta name="description" content="A collection of night-themed desktop wallpapers inspired by Japanese music. Explore by artist or track and download in three sizes.">
+  <title>夜想回廊 · Nocturne Atlas</title>
+  <meta name="description" content="音楽から生まれた夜の壁紙を集めたギャラリー。アーティストや曲から探して、3つのサイズでダウンロードできます。">
   <meta property="og:title" content="Nocturne Atlas">
   <meta property="og:image" content="https://larrtroffen.github.io/nocturne-atlas/previews/cover-63.webp">
   <link rel="icon" href="moon.svg" type="image/svg+xml">
   <link rel="preload" as="image" href="previews/cover-63.webp">
   <link rel="stylesheet" href="gallery.css">
-  <script defer src="language.js"></script>
-  <script defer src="gallery.js"></script>
+  <script defer src="language.js?v=2"></script>
+  <script defer src="gallery.js?v=2"></script>
 </head>
 <body>
   <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -43,16 +43,16 @@
         <ellipse cx="23" cy="25" rx="24" ry="6.5" transform="rotate(-32 23 25)" stroke-width="1.15"/>
         <use href="#spark" x="25" y="3" width="16" height="18"/><circle cx="23" cy="19" r="1.2" fill="currentColor" stroke="none"/>
       </svg>
-      <span><span data-copy="brand">Nocturne Atlas</span><small lang="en">NOCTURNE ATLAS</small></span>
+      <span><span data-copy="brand">夜想回廊</span><small lang="en">NOCTURNE ATLAS</small></span>
     </a>
     <nav data-label="navigation">
-      <a href="#gallery" data-view="gallery" data-copy="gallery">Gallery</a>
-      <a href="#series" data-view="series" data-copy="series">Collections</a>
-      <a href="#saved" data-view="saved" data-copy="saved">Favorites</a>
+      <a href="#gallery" data-view="gallery" data-copy="gallery">ギャラリー</a>
+      <a href="#series" data-view="series" data-copy="series">シリーズ</a>
+      <a href="#saved" data-view="saved" data-copy="saved">お気に入り</a>
     </nav>
     <div class="tools">
-      <label class="select language"><svg aria-hidden="true"><use href="#globe"/></svg><span id="locale-name">EN</span><svg aria-hidden="true"><use href="#down"/></svg>
-        <select id="language" data-label="language"><option value="en" lang="en">English</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ja" lang="ja">日本語</option></select>
+      <label class="select language"><svg aria-hidden="true"><use href="#globe"/></svg><span id="locale-name">日本語</span><svg aria-hidden="true"><use href="#down"/></svg>
+        <select id="language" data-label="language"><option value="ja" lang="ja">日本語</option><option value="en" lang="en">English</option><option value="zh" lang="zh-Hans">简体中文</option></select>
       </label>
       <button class="icon" id="find" data-label="find"><svg><use href="#search"/></svg></button>
       <i class="divider"></i>
@@ -64,10 +64,10 @@
       <div id="stills" aria-hidden="true"><img class="on" src="previews/cover-63.webp" alt="" fetchpriority="high"></div>
       <div class="hero-inner wrap">
         <div class="feature">
-          <div class="eyebrow"><svg><use href="#spark"/></svg><b data-copy="featured">Featured</b><span></span></div>
-          <div id="headline" aria-live="polite"><h1>Jellyfish Mail</h1><p><svg><use href="#record"/></svg><span id="author">Iyowa</span><i></i><span id="song">Peace</span></p></div>
+          <div class="eyebrow"><svg><use href="#spark"/></svg><b data-copy="featured">おすすめの壁紙</b><span></span></div>
+          <div id="headline" aria-live="polite"><h1>クラゲからの手紙</h1><p><svg><use href="#record"/></svg><span id="author">いよわ</span><i></i><span id="song">ピース</span></p></div>
           <div class="actions">
-            <button class="cta" id="inspect"><span data-copy="inspect">View wallpaper</span><svg><use href="#out"/></svg></button>
+            <button class="cta" id="inspect"><span data-copy="inspect">壁紙を見る</span><svg><use href="#out"/></svg></button>
             <button class="circle heart" id="save-feature"><svg><use href="#heart"/></svg></button>
             <button class="circle" id="get-feature" data-label="download"><svg><use href="#download"/></svg></button>
           </div>
@@ -84,9 +84,9 @@
       <section id="section-head" hidden><div class="eyebrow" id="section-kicker"></div><h1 id="section-title"></h1></section>
       <div id="series-index" hidden>
         <div id="artists"></div>
-        <h2 class="track-heading"><span data-copy="allTracks">All tracks</span><small id="track-count"></small></h2>
+        <h2 class="track-heading"><span data-copy="allTracks">全曲</span><small id="track-count"></small></h2>
         <div class="selection-list" id="editions"></div>
-        <h2 class="track-heading" data-copy="batches">Editions</h2>
+        <h2 class="track-heading" data-copy="batches">制作シリーズ</h2>
         <div class="selection-list" id="batches"></div>
       </div>
       <section id="library" data-label="library">
@@ -94,7 +94,7 @@
           <div id="filters" class="filters" data-label="filterArtist"></div>
           <div class="tools options">
             <label class="select" id="track-filter" hidden><span></span><svg><use href="#down"/></svg><select id="tracks" data-label="filterTrack"></select></label>
-            <label class="select"><span>Curated</span><svg><use href="#down"/></svg><select id="sort" data-label="sort"><option value="curated" data-copy="curated">Curated</option><option value="recent" data-copy="recent">Newest first</option><option value="number" data-copy="number">By number</option></select></label>
+            <label class="select"><span>おすすめ順</span><svg><use href="#down"/></svg><select id="sort" data-label="sort"><option value="curated" data-copy="curated">おすすめ順</option><option value="recent" data-copy="recent">新しい順</option><option value="number" data-copy="number">番号順</option></select></label>
             <i class="divider"></i>
             <button id="large" class="icon" data-label="large" aria-pressed="false"><svg><use href="#tiles"/></svg></button>
             <button id="compact" class="icon" data-label="compact" aria-pressed="true"><svg><use href="#dense"/></svg></button>
@@ -103,7 +103,7 @@
         <div id="grid"></div>
         <div id="empty" hidden><svg><use href="#heart"/></svg><p data-copy="noSaved"></p><a href="#gallery"><span data-copy="browse"></span> <svg><use href="#next"/></svg></a></div>
       </section>
-      <footer><span id="summary"></span><span data-copy="credit"></span><button id="top" data-copy="top">Back to top ↑</button></footer>
+      <footer><span id="summary"></span><span data-copy="credit"></span><button id="top" data-copy="top">先頭へ戻る ↑</button></footer>
     </div>
   </main>
   <dialog id="finder" data-label="search">

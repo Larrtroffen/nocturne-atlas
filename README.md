@@ -1,10 +1,10 @@
 # Nocturne Atlas
 
-[English](https://larrtroffen.github.io/nocturne-atlas/?lang=en) · [简体中文](https://larrtroffen.github.io/nocturne-atlas/?lang=zh) · [日本語](https://larrtroffen.github.io/nocturne-atlas/?lang=ja)
+[日本語](https://larrtroffen.github.io/nocturne-atlas/?lang=ja) · [English](https://larrtroffen.github.io/nocturne-atlas/?lang=en) · [简体中文](https://larrtroffen.github.io/nocturne-atlas/?lang=zh)
 
 68 desktop wallpapers inspired by 29 tracks by Iyowa, Kairiki Bear, LonePi and Sohbana. This is an unofficial, AI-assisted fan project. The featured artists did not create or endorse these wallpapers. Translated track names are browsing aids; the Japanese titles are also listed in Collections.
 
-Browse by track, search in any of the three languages, save favorites, or compare eight revised works with their earlier versions. The language selector remembers your choice in this browser. Favorites and layout preferences stay on your device.
+Browse by track, search in any of the three languages, save favorites, or compare eight revised works with their earlier versions. The site opens in Japanese by default. The language selector remembers your choice in this browser. A link with `?lang=ja`, `?lang=en` or `?lang=zh` overrides the saved preference for that visit. Favorites and layout preferences stay on your device.
 
 ## Viewing and downloads
 

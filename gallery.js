@@ -472,6 +472,8 @@ async function showFrame(work, oldVersion = false) {
     picture.dataset.ready = 'true';
   } catch {
     if (request === frameRequest) element('error').hidden = false;
+  } finally {
+    if (request === frameRequest && !isPlaying) reveal();
   }
 }
 function step(direction) {
