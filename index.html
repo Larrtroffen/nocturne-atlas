@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#0d0e13">
+  <title>Nocturne Atlas</title>
+  <meta name="description" content="A collection of night-themed desktop wallpapers inspired by Japanese music. Explore by artist or track and download in three sizes.">
+  <meta property="og:title" content="Nocturne Atlas">
+  <meta property="og:image" content="https://larrtroffen.github.io/nocturne-atlas/previews/cover-63.webp">
+  <link rel="icon" href="moon.svg" type="image/svg+xml">
+  <link rel="preload" as="image" href="previews/cover-63.webp">
+  <link rel="stylesheet" href="gallery.css">
+  <script defer src="language.js"></script>
+  <script defer src="gallery.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5.5 5.5"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/></symbol>
+    <symbol id="collapse" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6M9 21v-6H3m12 0h-6v6"/></symbol>
+    <symbol id="heart" viewBox="0 0 24 24"><path d="M12 20.8 3.8 13C-2.2 6.8 6 0 11.1 5.2l.9.9.9-.9C18 0 26.2 6.8 20.2 13Z"/></symbol>
+    <symbol id="folder" viewBox="0 0 24 24"><path d="M2.5 19.5V5a1.5 1.5 0 0 1 1.5-1.5h5l2.5 3H20A1.5 1.5 0 0 1 21.5 8v1.5M2.5 19.5l2.7-9h17.3l-2.6 9Z"/></symbol>
+    <symbol id="out" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+    <symbol id="forward" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+    <symbol id="next" viewBox="0 0 24 24"><path d="M3 12h18m-7-7 7 7-7 7"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="M5 5 19 19M19 5 5 19"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.5Q6 3 7.4 3.8L21 11.2q1.4.8 0 1.6L7.4 20.2Q6 21 6 19.5Z"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path stroke-width="3.6" d="M7 5v14M17 5v14"/></symbol>
+    <symbol id="record" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2.6"/><path d="M5.4 11A6.8 6.8 0 0 1 11 5.4M18.6 13a6.8 6.8 0 0 1-5.6 5.6"/></symbol>
+    <symbol id="tiles" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></symbol>
+    <symbol id="dense" viewBox="0 0 24 24"><path d="M3 3h4v4H3zm7 0h4v4h-4zm7 0h4v4h-4zM3 10h4v4H3zm7 0h4v4h-4zm7 0h4v4h-4zM3 17h4v4H3zm7 0h4v4h-4zm7 0h4v4h-4z" stroke-width="1.3"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 0C13.4 9.4 14.8 10.6 23 12 14.8 13.4 13.4 14.6 12 24 10.6 14.6 9.2 13.4 1 12 9.2 10.6 10.6 9.4 12 0"/></symbol>
+  </svg>
+  <header class="site-head wrap">
+    <a href="#gallery" class="brand" data-label="home">
+      <svg viewBox="0 0 48 48" class="emblem" aria-hidden="true">
+        <path d="M36 35A18 18 0 1 1 23 6a16 16 0 0 0 13 29Z" fill="currentColor" stroke="none"/>
+        <ellipse cx="23" cy="25" rx="24" ry="6.5" transform="rotate(-32 23 25)" stroke-width="1.15"/>
+        <use href="#spark" x="25" y="3" width="16" height="18"/><circle cx="23" cy="19" r="1.2" fill="currentColor" stroke="none"/>
+      </svg>
+      <span><span data-copy="brand">Nocturne Atlas</span><small lang="en">NOCTURNE ATLAS</small></span>
+    </a>
+    <nav data-label="navigation">
+      <a href="#gallery" data-view="gallery" data-copy="gallery">Gallery</a>
+      <a href="#series" data-view="series" data-copy="series">Collections</a>
+      <a href="#saved" data-view="saved" data-copy="saved">Favorites</a>
+    </nav>
+    <div class="tools">
+      <label class="select language"><svg aria-hidden="true"><use href="#globe"/></svg><span id="locale-name">EN</span><svg aria-hidden="true"><use href="#down"/></svg>
+        <select id="language" data-label="language"><option value="en" lang="en">English</option><option value="zh" lang="zh-Hans">简体中文</option><option value="ja" lang="ja">日本語</option></select>
+      </label>
+      <button class="icon" id="find" data-label="find"><svg><use href="#search"/></svg></button>
+      <i class="divider"></i>
+      <button class="icon" id="immerse" data-label="immerse"><svg><use href="#expand"/></svg></button>
+    </div>
+  </header>
+  <main>
+    <section id="hero" data-label="featured">
+      <div id="stills" aria-hidden="true"><img class="on" src="previews/cover-63.webp" alt="" fetchpriority="high"></div>
+      <div class="hero-inner wrap">
+        <div class="feature">
+          <div class="eyebrow"><svg><use href="#spark"/></svg><b data-copy="featured">Featured</b><span></span></div>
+          <div id="headline" aria-live="polite"><h1>Jellyfish Mail</h1><p><svg><use href="#record"/></svg><span id="author">Iyowa</span><i></i><span id="song">Peace</span></p></div>
+          <div class="actions">
+            <button class="cta" id="inspect"><span data-copy="inspect">View wallpaper</span><svg><use href="#out"/></svg></button>
+            <button class="circle heart" id="save-feature"><svg><use href="#heart"/></svg></button>
+            <button class="circle" id="get-feature" data-label="download"><svg><use href="#download"/></svg></button>
+          </div>
+        </div>
+        <div class="transport">
+          <button class="icon play" id="auto"><svg><use href="#play"/></svg></button>
+          <span id="position">01</span><div class="timeline" id="timeline"></div><span id="total">12</span>
+          <button class="circle" id="hero-back" data-label="previous"><svg><use href="#back"/></svg></button>
+          <button class="circle" id="hero-next" data-label="next"><svg><use href="#forward"/></svg></button>
+        </div>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="section-head" hidden><div class="eyebrow" id="section-kicker"></div><h1 id="section-title"></h1></section>
+      <div id="series-index" hidden>
+        <div id="artists"></div>
+        <h2 class="track-heading"><span data-copy="allTracks">All tracks</span><small id="track-count"></small></h2>
+        <div class="selection-list" id="editions"></div>
+        <h2 class="track-heading" data-copy="batches">Editions</h2>
+        <div class="selection-list" id="batches"></div>
+      </div>
+      <section id="library" data-label="library">
+        <div class="toolbar">
+          <div id="filters" class="filters" data-label="filterArtist"></div>
+          <div class="tools options">
+            <label class="select" id="track-filter" hidden><span></span><svg><use href="#down"/></svg><select id="tracks" data-label="filterTrack"></select></label>
+            <label class="select"><span>Curated</span><svg><use href="#down"/></svg><select id="sort" data-label="sort"><option value="curated" data-copy="curated">Curated</option><option value="recent" data-copy="recent">Newest first</option><option value="number" data-copy="number">By number</option></select></label>
+            <i class="divider"></i>
+            <button id="large" class="icon" data-label="large" aria-pressed="false"><svg><use href="#tiles"/></svg></button>
+            <button id="compact" class="icon" data-label="compact" aria-pressed="true"><svg><use href="#dense"/></svg></button>
+          </div>
+        </div>
+        <div id="grid"></div>
+        <div id="empty" hidden><svg><use href="#heart"/></svg><p data-copy="noSaved"></p><a href="#gallery"><span data-copy="browse"></span> <svg><use href="#next"/></svg></a></div>
+      </section>
+      <footer><span id="summary"></span><span data-copy="credit"></span><button id="top" data-copy="top">Back to top ↑</button></footer>
+    </div>
+  </main>
+  <dialog id="finder" data-label="search">
+    <div class="search-bar"><svg><use href="#search"/></svg><input data-label="search" type="search" autocomplete="off"><button class="icon" data-close data-label="closeSearch"><svg><use href="#close"/></svg></button></div>
+    <div id="results"></div>
+  </dialog>
+  <dialog id="downloads" aria-labelledby="download-title">
+    <div class="box-head"><h2 id="download-title" data-copy="downloads"></h2><button class="icon" data-close data-label="closeDownloads"><svg><use href="#close"/></svg></button></div>
+    <div id="formats"></div>
+  </dialog>
+  <dialog id="viewer" aria-labelledby="view-title">
+    <div id="canvas"><img alt="" id="picture" draggable="false"><span id="error" data-copy="missing" hidden></span></div>
+    <div class="bar upper">
+      <div class="view-meta"><span id="view-count"></span><strong id="view-title"></strong><span id="view-song"></span></div>
+      <div class="tools">
+        <button class="icon play" id="slideshow"><svg><use href="#play"/></svg></button>
+        <button class="icon" id="fullscreen" data-label="full"><svg><use href="#expand"/></svg></button>
+        <button class="icon" data-close data-label="closeView"><svg><use href="#close"/></svg></button>
+      </div>
+    </div>
+    <button id="previous" class="circle" data-label="previous"><svg><use href="#back"/></svg></button>
+    <button id="next-picture" class="circle" data-label="next"><svg><use href="#forward"/></svg></button>
+    <div class="bar lower">
+      <div class="tools" id="sizes" data-label="sizes">
+        <button data-size="wide" data-copy="wide"></button><button data-size="mac" data-copy="mac"></button><button data-size="original" data-copy="original"></button>
+        <span id="resolution"></span>
+      </div>
+      <div class="tools">
+        <button id="compare" hidden></button>
+        <button class="icon heart" id="save-view"><svg><use href="#heart"/></svg></button>
+        <a class="icon" id="open-file" download data-label="singleDownload"><svg><use href="#download"/></svg></a>
+      </div>
+    </div>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
+</html>
